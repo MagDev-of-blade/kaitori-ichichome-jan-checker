@@ -6,7 +6,7 @@
     "priceText": "要確認",
     "source": "買取一丁目",
     "url": "https://www.1-chome.com/searchResult?query=4521329432786",
-    "fetchedAt": "2026-12-19T11:55:54.520689+09:00"
+    "fetchedAt": "2026-12-19T20:10:25.524932+09:00"
   },
   {
     "jan": "4902370553031",
@@ -64,7 +64,7 @@
     "priceText": "要確認",
     "source": "買取一丁目",
     "url": "https://www.1-chome.com/searchResult?query=4902370553024",
-    "fetchedAt": "2026-12-19T11:55:53.916744+09:00"
+    "fetchedAt": "2026-12-19T20:10:24.739218+09:00"
   },
   {
     "jan": "4521329431932",
@@ -73,6 +73,6 @@
     "priceText": "要確認",
     "source": "買取一丁目",
     "url": "https://www.1-chome.com/searchResult?query=4521329431932",
-    "fetchedAt": "2026-12-19T11:55:55.401899+09:00"
+    "fetchedAt": "2026-12-19T20:10:26.166796+09:00"
   }
 ]
